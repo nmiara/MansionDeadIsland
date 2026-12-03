@@ -1,0 +1,640 @@
+fileFormatVersion: 2
+guid: 1608fd7fdcd0cdf4eb7c6b12d8af78f1
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 1 bh6601_1_face_vidro_transparente.002
+    second: {fileID: 2100000, guid: 1676188c2fff73f45ba7b9880e75e420, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bark Rose
+    second: {fileID: 2100000, guid: 7332012ff3077094092c680102d8da6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Borracha preta.001
+    second: {fileID: 2100000, guid: 32a149d70d885d54b82351c33132114a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Clean chrome
+    second: {fileID: 2100000, guid: 6331881fe34423e47b701fcda0c6012c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Climbing_Roses_Cube_Column_Yellow.jpg
+    second: {fileID: 2100000, guid: f09f34e0b92932d4f860b2b23006189c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Climbing_Roses_Plant_Leaf.jpeg
+    second: {fileID: 2100000, guid: b45dfe66c2619224fbf03e871afcea4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Climbing_Roses_Plant_Trunk.jpeg
+    second: {fileID: 2100000, guid: debfa0827244e7c4f84b55c8374e011f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Emmision
+    second: {fileID: 2100000, guid: d433a8ad09a648d4fb51ebdcc654cbe8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fabric 131
+    second: {fileID: 2100000, guid: 7c50d63dde488ec4d9118a9bd854c6fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ficus_Concinna_Bonsai_Pruned_Leaf02
+    second: {fileID: 2100000, guid: aef5172194f107246bcc75263edb0681, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ficus_Concinna_Bonsai_Pruned_Leaf02.001
+    second: {fileID: 2100000, guid: 3f61e74becfcd4047bf5f2b0ed4fdaaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ficus_Concinna_Bonsai_Pruned_Leaf02.002
+    second: {fileID: 2100000, guid: 798d7cd8293c5324d8365cb7fab595c3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ficus_Concinna_Bonsai_Pruned_Trunk03
+    second: {fileID: 2100000, guid: c4fea9b3ed482c9429ef372d205f0ffc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ficus_Concinna_Bonsai_Pruned_Trunk03.001
+    second: {fileID: 2100000, guid: b9fe6e04e74d1ca4ebcfc031ebcb9b39, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ficus_Concinna_Bonsai_Pruned_Trunk03.002
+    second: {fileID: 2100000, guid: 3f2940a7520182747b8da3e214f5736a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Flower Rose
+    second: {fileID: 2100000, guid: 1529e28f5523bea4fa0d11851d9a1421, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Greasy wood
+    second: {fileID: 2100000, guid: e2a20d2ceede832468920fd828608fb6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaf Rose
+    second: {fileID: 2100000, guid: c6f4d9d045188e94394f7fa02e39475a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mansion Door
+    second: {fileID: 2100000, guid: bb8cfe15d6ba7f44aa25b09495476d04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: 37fad864c442a044ba83e97520719701, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: d96b429787996b9458a22187a9ad4421, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.002
+    second: {fileID: 2100000, guid: f33ec0b57274c7c4bb4fed9225a6c994, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.003
+    second: {fileID: 2100000, guid: e34b941e136e46b409edc032d8869d9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.004
+    second: {fileID: 2100000, guid: 27b07563e88c24c43b82aaa5079d4a03, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.005
+    second: {fileID: 2100000, guid: 15d9aa944652bea47b31ba861813440a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.006
+    second: {fileID: 2100000, guid: ff089275218d1b348b0a781ec74fea83, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Paper
+    second: {fileID: 2100000, guid: 8528cd73d4263a048bc6731fb3946653, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Plastico preto.001
+    second: {fileID: 2100000, guid: d983deb51a4fa4542ac87a38dac090b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red Fabric
+    second: {fileID: 2100000, guid: a61e8a7325a9a4d49ba425226cf5fe5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Regular white marble tiles
+    second: {fileID: 2100000, guid: 7666f73972df26e40b5f8963749a3603, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rupesh_material
+    second: {fileID: 2100000, guid: efb0271da18b666469f2ef8a919b6b65, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stone.107
+    second: {fileID: 2100000, guid: 130dc5d64f48cee47981361fa6fefd9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Techo
+    second: {fileID: 2100000, guid: 5b34a6207702b1944838cf6a8ff6cf08, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vermelho3425.001
+    second: {fileID: 2100000, guid: c2ba652c959c917458401f140614bad8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wood Floor Walnut
+    second: {fileID: 2100000, guid: 4687dbe7aa01be149a16c29840e57e22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: beige simple carpet.006
+    second: {fileID: 2100000, guid: 05c2bf2f482f7e74ba8a35a1b37d4b6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_material
+    second: {fileID: 2100000, guid: 2bcb1122e29a48b4091b94e559741413, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_material.002
+    second: {fileID: 2100000, guid: 9e11a5b7c4f067449b64b084c0b97d2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_material.003
+    second: {fileID: 2100000, guid: 66a25ea6bbd1aab4fa6817a06d684090, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_material.004
+    second: {fileID: 2100000, guid: 22c646c2499b0864a81e7559f260bdfd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_material.005
+    second: {fileID: 2100000, guid: f4317f475ac2e0240a705411d7b177d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_material.006
+    second: {fileID: 2100000, guid: 2c290d3753acd6f49a4f1d3fa1054073, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: casa
+    second: {fileID: 2100000, guid: 262bc81201b5ee744a565a213b7aee78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: esquadria branca.001
+    second: {fileID: 2100000, guid: da34590c09eab044cb4ce18b3c4f9233, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pared dentro
+    second: {fileID: 2100000, guid: 5f956e564f3e94e4a96a8985eb5c03f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: posterHand_material.002
+    second: {fileID: 2100000, guid: 037d3feefc7c0344e86b8b760948cd93, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tv
+    second: {fileID: 2100000, guid: dd9a782bcc780bf4199d77f2df2d2d91, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Bark002_2K_Normal
+    second: {fileID: 2800000, guid: 8ea407483343cbe449037014bf12f0bb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Bark002_2K_Roughness
+    second: {fileID: 2800000, guid: 989b19017cda53847b7e49656d7619cf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Climbing_Roses_Plant_Trunk
+    second: {fileID: 2800000, guid: 747897dad53ba7c4ca8c3de649dd67bc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Climbing_Roses_Plant_Trunk_Normal
+    second: {fileID: 2800000, guid: bb105cb5c00769a44a8b079b7d9aae87, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Ficus_Concinna_Bonsai_Pruned_Trunk03
+    second: {fileID: 2800000, guid: 02bc9879f7d78554b9610a7de967ddfa, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Ficus_Concinna_Bonsai_Pruned_Trunk03_Normal
+    second: {fileID: 2800000, guid: f8aa4a7a69903094f85c89b01f4a3222, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Mansion Door_Normal
+    second: {fileID: 2800000, guid: 8c682cf1965dd56479badce56a367d75, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Rupesh_color
+    second: {fileID: 2800000, guid: 6fa4700668b681343802034d1f2b6bc6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Rupesh_normal
+    second: {fileID: 2800000, guid: 068997586248fa549b74ffb9f7ff076d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Rupesh_roug
+    second: {fileID: 2800000, guid: e5385f55008e61949a53e19374186682, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: SPEAKER_Bake1_PBR_Diffuse
+    second: {fileID: 2800000, guid: 9cabf74103ab8634580f2e2054e575a6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: SPEAKER_Bake1_PBR_Metalness
+    second: {fileID: 2800000, guid: 06fb79f98c0a8aa4996bdf26ea910856, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: SPEAKER_Bake1_PBR_Normal
+    second: {fileID: 2800000, guid: 404d3b9c25fe7a54ca6d5a9f88058e1b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: SPEAKER_Bake1_PBR_Roughness
+    second: {fileID: 2800000, guid: 97e860caf3e805d4ca0221ec2ceaff2b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: asphalt_06_diff_4k
+    second: {fileID: 2800000, guid: eee253e998253f74cad375d5ffda0860, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: asphalt_06_nor_gl_4k
+    second: {fileID: 2800000, guid: c3a892c669dab8b4eb70638ecb9ee7f1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: asphalt_06_rough_4k
+    second: {fileID: 2800000, guid: b1de7f79bedeb904691017c645d15fcd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: book_color
+    second: {fileID: 2800000, guid: e5618c705af8ff744b6eedbe4531d5e8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: book_roughness
+    second: {fileID: 2800000, guid: c46b9118f6b717847b87b6e07b434279, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: clean chrome_BaseColor
+    second: {fileID: 2800000, guid: 9875d0401aab3ba4b8cb46289d9a92b4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: clean chrome_Metallic
+    second: {fileID: 2800000, guid: fb4a26addd870134f9583838781ccd3c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: clean chrome_Normal
+    second: {fileID: 2800000, guid: 0729508fdbd9add4ea9c15d4e8f462a7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: clean chrome_Roughness
+    second: {fileID: 2800000, guid: 17cef58dc0ec3f74c81b5eea4792c26f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: color2
+    second: {fileID: 2800000, guid: bb97babbf23efa745a1cb4652d499116, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: fabric_131_roughness-2K
+    second: {fileID: 2800000, guid: 54488d3ea1805934eb44916f31e58350, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: fine_grained_wood_col_4k
+    second: {fileID: 2800000, guid: a9a3196c468a258458132eef20529b2b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: fine_grained_wood_nor_gl_4k
+    second: {fileID: 2800000, guid: 8071fe4b9f6708947a3f6a8ce89300cf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: fine_grained_wood_rough_4k
+    second: {fileID: 2800000, guid: 1117a2c48abef3745a6a4e8a7ddf3df0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kitchen_wood_diff_2k
+    second: {fileID: 2800000, guid: a8b3a8c331d1c43459e50dd9ed73b36e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kitchen_wood_nor_gl_2k
+    second: {fileID: 2800000, guid: f58521ccda40a124783b1b7e10e5100c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kitchen_wood_rough_2k
+    second: {fileID: 2800000, guid: 43b385bebb8b3f14fb4e48614042def2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: paper_02_color
+    second: {fileID: 2800000, guid: c7ce3587a2b6bc546b5fb8398067e652, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: paper_02_roughness
+    second: {fileID: 2800000, guid: b8d062e417bb7234d89d5af45854b960, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: photo_2026-02-24_14-15-59
+    second: {fileID: 2800000, guid: 770d77d0379ad3341893647dbebb577c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: photo_2026-02-24_14-16-06
+    second: {fileID: 2800000, guid: 060a31baae0ca3942afa41f3b77ffeb5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: photo_2026-02-24_14-16-11
+    second: {fileID: 2800000, guid: 8110561b8c8f22f45bbdac678fdf312a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: photo_2026-02-24_14-40-56
+    second: {fileID: 2800000, guid: 774f48a96e8152a45a42b97b15e3fc57, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: photo_2026-02-24_14-41-04
+    second: {fileID: 2800000, guid: e1acf0fa341be744d910249b107052de, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: plastered_wall_diff_4k
+    second: {fileID: 2800000, guid: 64826d587d23c704a8da22b25ea6d8db, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: plastered_wall_nor_gl_4k
+    second: {fileID: 2800000, guid: 98586417247384b42ba97becb9eb6458, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: plastered_wall_rough_4k
+    second: {fileID: 2800000, guid: 63aecba932f44ce4aa829d44878b45fa, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: posterHand_color
+    second: {fileID: 2800000, guid: e7b18fe969d9e2f4b86fa838e7846bb4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: posterHand_roughness
+    second: {fileID: 2800000, guid: 57808f4379120794ea09fe990d598092, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: smoke_speckled_veneer_diff_4k
+    second: {fileID: 2800000, guid: e7a75d4fd6c9b7943989dee3d0e87f9d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: smoke_speckled_veneer_nor_gl_4k
+    second: {fileID: 2800000, guid: 8e73d247dc5627a448271e71e328a911, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: smoke_speckled_veneer_rough_4k
+    second: {fileID: 2800000, guid: 7ae614dff76cb1e47a28e9f49a8489dd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: stone-137_diffuse
+    second: {fileID: 2800000, guid: 261f3cd2b3f701445ac8b60fb50daa98, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: stone-137_roughness
+    second: {fileID: 2800000, guid: e36535e95bc9fa8449e4fe2e056a0c27, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tapis beige simple_Metallic
+    second: {fileID: 2800000, guid: 832e86243bf1aca40bbdcfc3a52092f4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tapis beige simple_Normal
+    second: {fileID: 2800000, guid: 444591edae0e3f14fbd27b8930d24bbf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tapis beige simple_Roughness
+    second: {fileID: 2800000, guid: 503339606df237748bb8692fbbd9e803, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tv_Bake1_PBR_Diffuse
+    second: {fileID: 2800000, guid: 202fedd8ba2e31546bf0c687536c90d5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tv_Bake1_PBR_Metalness
+    second: {fileID: 2800000, guid: e0229a606ae77fe4583fa3417918f178, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tv_Bake1_PBR_Normal
+    second: {fileID: 2800000, guid: 688e9cdf7b7d1a742a9cc8d92ee998a5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tv_Bake1_PBR_Roughness
+    second: {fileID: 2800000, guid: 08d5317cf548f7e4581fbceec84f6fd0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: white regular marble tiles_BaseColor
+    second: {fileID: 2800000, guid: 2278e6fbc19471f44aba478736d5de5b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: white regular marble tiles_Metallic
+    second: {fileID: 2800000, guid: 7214a824430dbd64aab83f1cf0120280, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: white regular marble tiles_Normal
+    second: {fileID: 2800000, guid: 8617f21228712a44da801a6053e69b64, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: white regular marble tiles_Roughness
+    second: {fileID: 2800000, guid: 06da014d0f6e1464ab2ef7253e15c8c0, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
