@@ -1,12 +1,17 @@
 fileFormatVersion: 2
-guid: 185ac66507617ea429ffe95c0652a34e
+guid: 0c11a1edc180921469fb5f490189fe84
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong1
+    second: {fileID: 2100000, guid: e4d2263e842b92a428a78db1ed1c0981, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
+    materialName: 1
     materialSearch: 1
     materialLocation: 1
   animations:
