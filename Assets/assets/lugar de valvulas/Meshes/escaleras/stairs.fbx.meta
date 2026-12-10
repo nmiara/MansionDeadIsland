@@ -1,0 +1,255 @@
+fileFormatVersion: 2
+guid: 35e7efda44d6b4144b0c51084150821f
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stepladder_chains
+    second: {fileID: 2100000, guid: d0c774fef9148934b8c34d8a7f306962, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stepladder_main
+    second: {fileID: 2100000, guid: 651dec2ad92aad34fabb80462a40bb91, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stepladder_metal
+    second: {fileID: 2100000, guid: 8b7349f1bdc1dcc41b521dac4d46c698, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stepladder_rsteps
+    second: {fileID: 2100000, guid: cca24bcfd654fd04d8bd4acaadb343bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stepladder_screws
+    second: {fileID: 2100000, guid: fc9390cc74fc66d449ef449f425f9f5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stepladder_steps
+    second: {fileID: 2100000, guid: 9f79d94984e730149a9d93be5b07f26f, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_chains_BaseColor
+    second: {fileID: 2800000, guid: 435811595fc806446b2d3438a85ca0b6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_chains_Metallic
+    second: {fileID: 2800000, guid: 75e9bb01bb5aad84cbecc28fb9c0d566, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_chains_Normal
+    second: {fileID: 2800000, guid: 3d4b0d3bb69fa524095d64a84eda40f6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_chains_Roughness
+    second: {fileID: 2800000, guid: 50f6f8b1db631114eb97d4a3c37dd0b5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_main_BaseColor
+    second: {fileID: 2800000, guid: f076e3fb9ccf0f94a9aefbbb7cdb07ec, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_main_Metallic
+    second: {fileID: 2800000, guid: f5d84ee6f178dfb48b4ecf2a2eb50c0d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_main_Normal
+    second: {fileID: 2800000, guid: c52e071d71bfdde4993671c3d277b2b0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_main_Roughness
+    second: {fileID: 2800000, guid: 6b56a238cf53355499fc261b1c5fa400, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_metal_BaseColor
+    second: {fileID: 2800000, guid: 47ead4eafe03fb3408799c7ca249110f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_metal_Metallic
+    second: {fileID: 2800000, guid: b5adfcc0dd17ac04b92d8df569238dc1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_metal_Normal
+    second: {fileID: 2800000, guid: b592ca5bfbde1f44e8b8b46fdeda9b2c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_metal_Roughness
+    second: {fileID: 2800000, guid: b6425107ac35fc642b5848208ed97cbe, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_rsteps_BaseColor
+    second: {fileID: 2800000, guid: d2a41d853d6a9aa4c9e0d72ba806a9c8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_rsteps_Metallic
+    second: {fileID: 2800000, guid: e380b96aac4b8a34f81e9aa374fbf146, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_rsteps_Normal
+    second: {fileID: 2800000, guid: af1baf9d7ae70424a9d5a66fe5fe04bd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_rsteps_Roughness
+    second: {fileID: 2800000, guid: 3db498a0306b009469b5c972f4d6f4a4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_screws_BaseColor
+    second: {fileID: 2800000, guid: ef985a80c392a9b41b8998a2863b708f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_screws_Metallic
+    second: {fileID: 2800000, guid: 0ca46c447a66ac440a6b92327e9288bc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_screws_Normal
+    second: {fileID: 2800000, guid: 95df5ceff408f7745ad0853ded9aff94, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_screws_Roughness
+    second: {fileID: 2800000, guid: 8c10698a52ea5a045bc2b2a56cd34a13, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_steps_BaseColor
+    second: {fileID: 2800000, guid: c55265336cf0ade49808ca2d3f5e8dd3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_steps_Metallic
+    second: {fileID: 2800000, guid: 436f736f7e3a64b48b185bf76986e941, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BKsteppladder_steppladder_steps_Normal
+    second: {fileID: 2800000, guid: 53c229c69876a5d45bb5f7856d979d48, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
