@@ -20,6 +20,8 @@ public class FirstPersonController : MonoBehaviour
     private float verticalVelocity;
     private float cameraPitch;
 
+    [Header("Interacción")]
+    [SerializeField] private float interactDistance = 3f;
     private void Awake()
     {
         controller = GetComponent<CharacterController>();
@@ -44,6 +46,11 @@ public class FirstPersonController : MonoBehaviour
         {
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
+        }
+
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            InteractWithSomething();
         }
     }
 
@@ -80,5 +87,20 @@ public class FirstPersonController : MonoBehaviour
 
         Vector3 velocity = move * speed + Vector3.up * verticalVelocity;
         controller.Move(velocity * Time.deltaTime);
+    }
+
+    public void InteractWithSomething()
+    {
+        Ray ray = new Ray(cameraTransform.position, cameraTransform.forward);
+
+        if (Physics.Raycast(ray, out RaycastHit hit, interactDistance))
+        {
+            I_Interactable interactable = hit.collider.GetComponent<I_Interactable>();
+
+            if (interactable != null)
+            {
+                interactable.Interact();
+            }
+        }
     }
 }
