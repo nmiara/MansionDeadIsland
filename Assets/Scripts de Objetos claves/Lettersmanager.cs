@@ -10,6 +10,7 @@ public class LettersManager : MonoBehaviour
     public static LettersManager Instance;
     [SerializeField] private UnityEngine.UI.Image letterBackground;
     [SerializeField] private TextMeshProUGUI letterText;
+    string lastMessage;
 
     private Coroutine hideCoroutine;
 
@@ -17,7 +18,15 @@ public class LettersManager : MonoBehaviour
     {
        Instance = this;
         if (letterBackground != null)
-            letterBackground.gameObject.SetActive(false);
+            letterBackground.gameObject.SetActive(true);
+    }
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            ShowLetter(lastMessage, 3f);
+        }
     }
 
     public void ShowLetter(string message, float duration)
@@ -30,6 +39,8 @@ public class LettersManager : MonoBehaviour
 
         if (duration > 0f)
             hideCoroutine = StartCoroutine(HideAfterTime(duration));
+
+        lastMessage = message;
     }
 
     public void HideLetter()

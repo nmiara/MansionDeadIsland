@@ -15,6 +15,8 @@ public class Board : MonoBehaviour, I_Interactable
             LettersManager.Instance.ShowLetter(letterMessage, showTime);
         }
 
+        gameObject.SetActive(false);
+
         if (doorToOpen != null)
         {
             doorToOpen.SetActive(false);
